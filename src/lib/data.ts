@@ -1,0 +1,143 @@
+import type { Skill, Project, Experience, NavItem } from '@/types';
+
+export const navItems: NavItem[] = [
+  { label: 'Home', href: '#home' },
+  { label: 'About', href: '#about' },
+  { label: 'Skills', href: '#skills' },
+  { label: 'Projects', href: '#projects' },
+  { label: 'Experience', href: '#experience' },
+  { label: 'Contact', href: '#contact' },
+];
+
+export const skills: Skill[] = [
+  { name: 'React', level: 95, category: 'frontend' },
+  { name: 'TypeScript', level: 90, category: 'frontend' },
+  { name: 'Next.js', level: 88, category: 'frontend' },
+  { name: 'Tailwind CSS', level: 92, category: 'frontend' },
+  { name: 'Vue.js', level: 75, category: 'frontend' },
+  { name: 'Node.js', level: 85, category: 'backend' },
+  { name: 'PostgreSQL', level: 78, category: 'backend' },
+  { name: 'GraphQL', level: 80, category: 'backend' },
+  { name: 'Python', level: 72, category: 'backend' },
+  { name: 'Redis', level: 68, category: 'backend' },
+  { name: 'Docker', level: 82, category: 'tools' },
+  { name: 'Git', level: 94, category: 'tools' },
+  { name: 'CI/CD', level: 76, category: 'tools' },
+  { name: 'AWS', level: 70, category: 'tools' },
+  { name: 'Figma', level: 80, category: 'design' },
+  { name: 'Framer', level: 65, category: 'design' },
+];
+
+export const projects: Project[] = [
+  {
+    id: 1,
+    title: 'DevFlow',
+    description: 'A real-time collaborative code editor with AI-powered suggestions, syntax highlighting, and multi-cursor support for seamless team coding sessions.',
+    tags: ['React', 'WebSockets', 'Node.js', 'Monaco Editor', 'Redis'],
+    link: '#',
+    repo: '#',
+    featured: true,
+    color: '#6c63ff',
+  },
+  {
+    id: 2,
+    title: 'PixelCanvas',
+    description: 'An infinite canvas design tool with vector editing, component libraries, and real-time collaboration — built entirely in the browser.',
+    tags: ['TypeScript', 'Canvas API', 'WebGL', 'React', 'IndexedDB'],
+    link: '#',
+    repo: '#',
+    featured: true,
+    color: '#ff6584',
+  },
+  {
+    id: 3,
+    title: 'Lumina Dashboard',
+    description: 'An analytics dashboard for SaaS products with customizable widgets, real-time charts, and an intuitive drag-and-drop layout editor.',
+    tags: ['Next.js', 'D3.js', 'PostgreSQL', 'Prisma', 'Tailwind'],
+    link: '#',
+    repo: '#',
+    featured: true,
+    color: '#43e97b',
+  },
+  {
+    id: 4,
+    title: 'Horizon API',
+    description: 'A high-performance REST & GraphQL API gateway with rate limiting, caching, observability, and auto-generated SDKs.',
+    tags: ['Node.js', 'GraphQL', 'Redis', 'Docker', 'Kubernetes'],
+    link: '#',
+    repo: '#',
+    featured: false,
+    color: '#f7971e',
+  },
+  {
+    id: 5,
+    title: 'NoteAI',
+    description: 'An AI-powered note-taking app with semantic search, smart summarization, and automatic tagging using natural language processing.',
+    tags: ['React', 'Python', 'OpenAI', 'Pinecone', 'FastAPI'],
+    link: '#',
+    repo: '#',
+    featured: false,
+    color: '#a18cd1',
+  },
+  {
+    id: 6,
+    title: 'CryptoTrack',
+    description: 'A portfolio tracker for crypto assets with live prices, profit/loss analysis, tax reporting, and multi-exchange integrations.',
+    tags: ['Vue.js', 'Node.js', 'WebSockets', 'Chart.js', 'MongoDB'],
+    link: '#',
+    repo: '#',
+    featured: false,
+    color: '#f093fb',
+  },
+];
+
+export const experiences: Experience[] = [
+  {
+    id: 1,
+    role: 'Senior Frontend Engineer',
+    company: 'Stripe',
+    period: '2022 — Present',
+    description: [
+      'Led the redesign of the Stripe Dashboard, improving user engagement by 34% and cutting support tickets by 22%.',
+      'Built a component library used by 80+ engineers across 6 product teams.',
+      'Drove adoption of TypeScript across the frontend codebase — from 40% to 95% coverage.',
+    ],
+    tech: ['React', 'TypeScript', 'GraphQL', 'Figma'],
+  },
+  {
+    id: 2,
+    role: 'Full-Stack Engineer',
+    company: 'Linear',
+    period: '2020 — 2022',
+    description: [
+      'Developed core features for the issue tracker including keyboard shortcuts, command palette, and timeline view.',
+      'Optimized WebSocket sync engine reducing latency by 60% for real-time collaboration.',
+      'Implemented offline-first architecture using IndexedDB and service workers.',
+    ],
+    tech: ['React', 'Node.js', 'PostgreSQL', 'WebSockets'],
+  },
+  {
+    id: 3,
+    role: 'Software Engineer',
+    company: 'Vercel',
+    period: '2018 — 2020',
+    description: [
+      'Built the deployment pipeline UI consumed by millions of developers worldwide.',
+      'Created a custom Markdown preview engine with live reloading and theme support.',
+      'Contributed to Next.js open source with 30+ merged PRs in core and documentation.',
+    ],
+    tech: ['Next.js', 'Go', 'Docker', 'AWS'],
+  },
+  {
+    id: 4,
+    role: 'Frontend Developer',
+    company: 'Shopify',
+    period: '2016 — 2018',
+    description: [
+      'Shipped merchant-facing features for the Shopify Admin used by 1M+ stores.',
+      'Migrated legacy Backbone.js components to React, reducing bundle size by 45%.',
+      'Wrote comprehensive test suites achieving 92% code coverage across the admin panel.',
+    ],
+    tech: ['React', 'Ruby on Rails', 'GraphQL', 'Polaris'],
+  },
+];
